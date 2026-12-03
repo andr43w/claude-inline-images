@@ -6,19 +6,23 @@ This mod draws the picture right there in the chat, under the link. The link sti
 
 ## Install
 
-At the prompt of a Claude Code session in a terminal:
+From a shell (a terminal, or VS Code's own terminal):
 
 ```
-/plugin install inline-images --marketplace andr43w/claude-inline-images
+claude plugin marketplace add andr43w/claude-inline-images
+claude plugin install inline-images@claude-inline-images
 ```
 
-Answer `y` to add the marketplace, then press Enter to install for your user. It is active straight away, and in every session after that, VS Code included.
-
-From a shell instead:
+Or at the prompt of a Claude Code session in a terminal:
 
 ```
-claude plugin install inline-images --marketplace andr43w/claude-inline-images
+/plugin marketplace add andr43w/claude-inline-images
+/plugin install inline-images@claude-inline-images
 ```
+
+It installs for your user, so it is on in every Claude Code session from then on, VS Code included. Start a new chat in VS Code to see it.
+
+To update to the latest version later: `claude plugin marketplace update claude-inline-images`. To remove it: `claude plugin uninstall inline-images@claude-inline-images`.
 
 ## How it works
 

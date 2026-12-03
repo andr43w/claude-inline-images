@@ -1,5 +1,6 @@
 {
   "name": "claude-inline-images",
   "owner": { "name": "andr43w" },
+  "description": "Shows the images Claude sends inside the VS Code chat panel",
   "plugins": [{ "name": "inline-images", "source": "./" }]
 }
