@@ -1,0 +1,8 @@
+{
+  "name": "inline-images",
+  "version": "1.0.0",
+  "description": "Shows the images Claude sends you inside the VS Code chat panel, instead of only a link",
+  "author": { "name": "andr43w" },
+  "repository": "https://github.com/andr43w/claude-inline-images",
+  "license": "MIT"
+}
